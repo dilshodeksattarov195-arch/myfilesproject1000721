@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicesrocess",
+        "uuid": 627991,
+        "checksum": "jfj5sr"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
